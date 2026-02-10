@@ -1,0 +1,14 @@
+C:\Users\PC5\TERPG\bin\Debug\net10.0\TERPG.exe
+C:\Users\PC5\TERPG\bin\Debug\net10.0\TERPG.deps.json
+C:\Users\PC5\TERPG\bin\Debug\net10.0\TERPG.runtimeconfig.json
+C:\Users\PC5\TERPG\bin\Debug\net10.0\TERPG.dll
+C:\Users\PC5\TERPG\bin\Debug\net10.0\TERPG.pdb
+C:\Users\PC5\TERPG\obj\Debug\net10.0\TERPG.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC5\TERPG\obj\Debug\net10.0\TERPG.AssemblyInfoInputs.cache
+C:\Users\PC5\TERPG\obj\Debug\net10.0\TERPG.AssemblyInfo.cs
+C:\Users\PC5\TERPG\obj\Debug\net10.0\TERPG.csproj.CoreCompileInputs.cache
+C:\Users\PC5\TERPG\obj\Debug\net10.0\TERPG.dll
+C:\Users\PC5\TERPG\obj\Debug\net10.0\refint\TERPG.dll
+C:\Users\PC5\TERPG\obj\Debug\net10.0\TERPG.pdb
+C:\Users\PC5\TERPG\obj\Debug\net10.0\TERPG.genruntimeconfig.cache
+C:\Users\PC5\TERPG\obj\Debug\net10.0\ref\TERPG.dll
