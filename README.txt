@@ -10,7 +10,7 @@
 
 >> OYUN ADI: Terminal RPG: Lords of Console
 >> SÜRÜM: v1.0.0
->> GELİŞTİRİCİ: [Senin Adın/Mahlasın]
+>> GELİŞTİRİCİ: [216mse]
 
 --------------------------------------------------------------------------------
 1. OYUN HAKKINDA
@@ -38,7 +38,7 @@ mekaniklerle birleştiren bir hayatta kalma RPG'sidir.
 4. BİLİNEN HATALAR & İLETİŞİM
 --------------------------------------------------------------------------------
 Eğer bir hata (bug) ile karşılaşırsan veya oyunumu çok sevdiysen 
-bana [Buraya Sosyal Medya Linkini veya Mailini Yaz] adresinden ulaşabilirsin.
+bana[eyice2012suleyman@gmail.com] adresinden ulaşabilirsin.
 
 --------------------------------------------------------------------------------
 Teşekkürler: Bu yolculukta yanımda olduğun için teşekkürler, Savaşçı!
